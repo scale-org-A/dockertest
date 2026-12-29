@@ -1,0 +1,10 @@
+version: '3'
+services:
+  web:
+    image: "vembubalaji/composeapp:v1"
+    ports:
+      - "5000:5000"
+    deploy:
+      replicas: 3
+  redis:
+    image: "redis:alpine"
